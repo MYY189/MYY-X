@@ -1,4 +1,4 @@
-# MYY
+# MYY-X
 
 A social app in the style of X: **React** (Vite) + **Django REST Framework** + **MongoDB**, with WebSockets for live updates.
 
